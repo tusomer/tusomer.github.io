@@ -1,0 +1,1 @@
+import"./sayfa.I40mOKgm.js";
